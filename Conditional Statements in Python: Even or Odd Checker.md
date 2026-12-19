@@ -18,7 +18,7 @@ if a % 2 == 0: print("EVEN") else: print("ODD")
 
 ## Output
 Enter a number:23 
-print()
+```
 ODD 
 
 ## Result
