@@ -17,8 +17,10 @@ a = int(input("Enter a number: "))
 if a % 2 == 0: print("EVEN") else: print("ODD")
 
 ## Output
-Enter a number:23 
+```text
+Enter a number:23
 ODD
+```
 
 
 ## Result
